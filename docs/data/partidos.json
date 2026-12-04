@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T17:16:03.260568+00:00",
+  "generated_at": "2026-12-04T07:45:15.055691+00:00",
   "competicion": "PRIMERA FUTGAL",
   "grupo": "GRUPO 4",
   "source": {
@@ -897,7 +897,80 @@
         "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=1431265"
       }
     ],
-    "14": [],
+    "14": [
+      {
+        "equipo_local": "LOÑOA C.F.",
+        "equipo_visitante": "FRANCELOS F.C.",
+        "arbitro": "BOIMORTO BLANCO, UXIA",
+        "asistente1": "JIMENEZ DOMINGUEZ, MANUEL",
+        "asistente2": "GONZALEZ CASTELAO, XABIER",
+        "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=1431269"
+      },
+      {
+        "equipo_local": "MASIDE F.C.",
+        "equipo_visitante": "RAYO 21 C.F.",
+        "arbitro": "PEREZ QUINTAS, MARTIN",
+        "asistente1": "PEREZ IGLESIAS, ALBA",
+        "asistente2": "MARTIN CARNERO, IAGO",
+        "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=1431271"
+      },
+      {
+        "equipo_local": "CLUB LEMOS B",
+        "equipo_visitante": "A PEROXA C.F.",
+        "arbitro": "VALIN GONZALEZ, ALVARO",
+        "asistente1": "LOPEZ RODRIGUEZ, DIEGO",
+        "asistente2": "REGUEIRO ROMERO, ISMAEL",
+        "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=1431274"
+      },
+      {
+        "equipo_local": "MONTERREY C.F.",
+        "equipo_visitante": "C.D. VELLE",
+        "arbitro": "ROBLES GONZALEZ, CHRISTIAN",
+        "asistente1": "MOSQUERA PAEZ, JAIMIES",
+        "asistente2": "PINTOS FERNANDEZ, EREA",
+        "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=1431273"
+      },
+      {
+        "equipo_local": "SPORTING CARBALLIÑO",
+        "equipo_visitante": "SPORTING CELANOVA",
+        "arbitro": "GUZMAN FALCON, DAVID",
+        "asistente1": "REQUEJO FERNANDEZ, DAVID",
+        "asistente2": "RODRIGUEZ PRESAS, IZAN",
+        "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=1431277"
+      },
+      {
+        "equipo_local": "C.D. MUIÑOS",
+        "equipo_visitante": "C.D. CORGOMO VILAMARTIN",
+        "arbitro": "RODRIGUEZ GRANDE, ERO",
+        "asistente1": "FEIJOO PAZOS, CELIA",
+        "asistente2": "PEREZ OCHANDATEGUI, IBAN",
+        "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=1431270"
+      },
+      {
+        "equipo_local": "S.D. NOGUEIRA RAMUIN",
+        "equipo_visitante": "A.C.D. POLIGONO SAN CIPRIAN",
+        "arbitro": "ALVES PEREIRA, VICTOR ENMANUEL",
+        "asistente1": "FERNANDEZ VASALLO, PABLO",
+        "asistente2": "FERREIRA FERNANDEZ, XURXO",
+        "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=1431276"
+      },
+      {
+        "equipo_local": "C.D. MACEDA",
+        "equipo_visitante": "ATLETICO VILARIÑO",
+        "arbitro": "CERREDA FERRON, DANIEL",
+        "asistente1": "FERREIRA OLIVEIRA, IVAN",
+        "asistente2": "GALLEGO CABANAS, ALICIA",
+        "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=1431272"
+      },
+      {
+        "equipo_local": "LAMELA C.F.",
+        "equipo_visitante": "C.D. LA PURISIMA",
+        "arbitro": "GOMEZ GUTIERREZ, ADRIAN JOSE",
+        "asistente1": "LOPEZ VELO, DAVID",
+        "asistente2": "PAMPIN RAÑA, MARIA",
+        "url": "https://www.futgal.es/pnfg/NPcd/NFG_CmpPrevio?cod_primaria=1000120&CodActa=1431275"
+      }
+    ],
     "15": [],
     "16": [],
     "17": [],
